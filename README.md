@@ -1,3 +1,15 @@
+<!-- en-overview-added -->
+> **English Overview** · *Full Chinese documentation is preserved below.*
+
+# cardputer-groovebox
+
+8-voice step sequencer synthesizer (5 waveforms, 5 drum voices, 16-step sequencer) for **M5Stack Cardputer**.
+
+- **Hardware / Platform**: M5Stack Cardputer / ADV (ESP32-S3)
+- **Author**: [Hebian (`wwhebian-sudo`)](https://github.com/wwhebian-sudo)
+
+---
+
 # Cardputer Groovebox · 口袋里的 8 声部合成器
 
 在 M5Stack Cardputer ADV 上做一个能装进口袋的 groovebox：8 声部复音合成 + 5 种鼓 + 16 步序列器 + 琶音器。开机就能弹，录一段循环，再叠鼓，像玩一台小 Tracker。
